@@ -4,6 +4,8 @@
 [![ATS Safe](https://img.shields.io/badge/ATS-Single%20Column%20%26%20Verified-success)](#ecosistema-de-edici%C3%B3n-y-generaci%C3%B3n-de-documentos)
 [![Zero Fabrication](https://img.shields.io/badge/Policy-Zero%20Fabrication%20(E1--E3)-critical)](#regla-rectora-y-niveles-de-evidencia)
 
+> **Idioma / Language:** **Edición en Español** | [English Edition](en/README.md)
+
 Sistema agéntico modular, medible y **Zero-Fabrication** para adaptar, auditar y exportar currículums (CV), cartas de presentación y preparación activa de entrevistas con verificación estricta de hechos (`E1–E6`), compatibilidad nativa con parsers ATS (Workday, Greenhouse, Lever, iCIMS, Oracle, SAP, Eightfold) y soporte completo para **ChatGPT**, **GitHub Copilot**, **Microsoft 365 Copilot (Word)**, **Google Docs / Gemini**, **Antigravity** y **Claude**.
 
 > [!IMPORTANT]
