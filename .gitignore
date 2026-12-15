@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated resume binaries & temporary outputs
+output_*.docx
+*.tmp.docx
+*_plaintext.txt
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
